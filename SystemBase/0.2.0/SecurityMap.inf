@@ -1,580 +1,342 @@
-DEFAULT_CONFIGURATION
-    FILE_USER
-        root
-    FILE_GROUP
-        root
-    FILE_MODE
-        0644
-    DIRECTORY_USER
-        root
-    DIRECTORY_GROUP
-        root
-    DIRECTORY_MODE
-        0755
-    CAPABILITIES
-    ACL
-    SELINUX
-        LABEL
-            policy
+DEFAULTCONFIGURATION
+    fileUser:       root
+    fileGroup:      root
+    fileMode:       0644
+    directoryUser:  root
+    directoryGroup: root
+    directoryMode:  0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
 DESCRIPTORS
-    ENTRY
-        TARGET
-            /bin
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /bin
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /boot
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /boot
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /dev/shm
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            1777
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /dev/shm
+    type:         directory
+    user:         root
+    group:        root
+    mode:         1777
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /etc
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /etc
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /etc/ism
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /etc/ism
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /lib32
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /lib32
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /lib64
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /lib64
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /libx32
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /libx32
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /root
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0750
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /root
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0750
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /sbin
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /sbin
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /sources
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /sources
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /tmp
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            1777
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /tmp
+    type:         directory
+    user:         root
+    group:        root
+    mode:         1777
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /tmp/ism
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /tmp/ism
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /tools
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /tools
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /usr
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /usr
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/ism
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/ism
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/log/ism
-        TYPE
-            directory
-        USER
-            ism
-        GROUP
-            ism
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/log/ism
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/tmp
-        TYPE
-            directory
-        USER
-            root
-        GROUP
-            root
-        MODE
-            1777
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/tmp
+    type:         directory
+    user:         root
+    group:        root
+    mode:         1777
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/log/btmp
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0600
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/log/btmp
+    type:         file
+    user:         root
+    group:        root
+    mode:         0600
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/log/faillog
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0600
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/log/faillog
+    type:         file
+    user:         root
+    group:        root
+    mode:         0600
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/log/lastlog
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            utmp
-        MODE
-            0664
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/log/lastlog
+    type:         file
+    user:         root
+    group:        utmp
+    mode:         0664
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        TARGET
-            /var/log/wtmp
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            utmp
-        MODE
-            0664
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /var/log/wtmp
+    type:         file
+    user:         root
+    group:        utmp
+    mode:         0664
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /bin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /bin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /etc/init.d/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /etc/init.d/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /etc/local.d/*.start
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /etc/local.d/*.start
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /etc/local.d/*.stop
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /etc/local.d/*.stop
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /sbin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /sbin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /tools/bin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /tools/bin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /tools/sbin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /tools/sbin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /usr/bin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /usr/bin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /usr/libexec/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /usr/libexec/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
 
-    ENTRY
-        PATTERN
-            /usr/sbin/*
-        TYPE
-            file
-        USER
-            root
-        GROUP
-            root
-        MODE
-            0755
-        CAPABILITIES
-        ACL
-        SELINUX
-            LABEL
-                policy
+    target:       /usr/sbin/*
+    type:         file
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
