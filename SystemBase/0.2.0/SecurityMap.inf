@@ -340,3 +340,43 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /usr/bin
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/lib64
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /usr/sbin
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /var/lib/ism
+    type:         directory
+    user:         ism
+    group:        ism
+    mode:         0755
+    capabilities:
+    acl:
+    selinux:
+        label: policy
