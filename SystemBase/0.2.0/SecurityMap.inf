@@ -31,16 +31,6 @@ DESCRIPTORS
     selinux:
         label: policy
 
-    target:       /dev/shm
-    type:         directory
-    user:         root
-    group:        root
-    mode:         1777
-    capabilities:
-    acl:
-    selinux:
-        label: policy
-
     target:       /etc
     type:         directory
     user:         root
