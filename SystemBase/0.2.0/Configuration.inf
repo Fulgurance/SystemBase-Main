@@ -1,0 +1,48 @@
+FILES
+    path: /etc/os-release
+    description: System identity in os-release
+    format: assignment
+    entries:
+        keyword: NAME
+        description: Distribution name
+        type: string
+
+        keyword: VERSION
+        description: Distribution version
+        type: string
+
+        keyword: PRETTY_NAME
+        description: Distribution pretty name
+        type: string
+
+        keyword: HOME_URL
+        description: Distribution home url
+        type: string
+
+        keyword: SUPPORT_URL
+        description: Distribution support url
+        type: string
+
+        keyword: BUG_REPORT_URL
+        description: Distribution bug report url
+        type: string
+
+        keyword: PRIVACY_POLICY_URL
+        description: Distribution privacy policy url
+        type: string
+
+        keyword: VARIANT
+        description: Distribution variant
+        type: string
+
+    path: /etc/lsb-release
+    description: System identity in lsb-release
+    format: assignment
+    entries:
+        keyword: DISTRIB_CODENAME
+        description: Distribution codename
+        type: string
+
+        keyword: DISTRIB_DESCRIPTION
+        description: Distribution description
+        type: string
