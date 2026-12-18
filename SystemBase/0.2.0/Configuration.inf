@@ -35,6 +35,30 @@ FILES
         description: Distribution variant
         type: string
 
+        keyword: ID
+        description: Id
+        type: string
+
+        keyword: VERSION_ID
+        description: Version id
+        type: string
+
+        keyword: VARIANT_ID
+        description: Variant id
+        type: string
+
+        keyword: BUILD_ID
+        description: Build id
+        type: string
+
+        keyword: CPE_NAME
+        description: Cpe name
+        type: string
+
+        keyword: ANSI_COLOR
+        description: Ansi color
+        type: string
+
     path: /etc/lsb-release
     description: System identity in lsb-release
     format: assignment
@@ -45,4 +69,12 @@ FILES
 
         keyword: DISTRIB_DESCRIPTION
         description: Distribution description
+        type: string
+
+        keyword: DISTRIB_ID
+        description: Distrib id
+        type: string
+
+        keyword: DISTRIB_RELEASE
+        description: Distrib release
         type: string
