@@ -2,6 +2,10 @@ FILES
     path: /etc/os-release
     description: System identity in os-release
     format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
     entries:
         keyword: NAME
         description: Distribution name
@@ -62,6 +66,10 @@ FILES
     path: /etc/lsb-release
     description: System identity in lsb-release
     format: assignment
+    separator: =
+    comments:
+        #
+    quotation: double
     entries:
         keyword: DISTRIB_CODENAME
         description: Distribution codename
