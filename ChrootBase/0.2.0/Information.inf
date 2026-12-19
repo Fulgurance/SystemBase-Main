@@ -12,8 +12,3 @@ WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/ChrootBase
 DEPENDENCIES
         @ProgrammingTools-Main:Gcc>=0.0.0(Pass3)
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES
