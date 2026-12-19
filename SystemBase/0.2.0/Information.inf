@@ -11,31 +11,31 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/SystemBase
 DEPENDENCIES
-        @SecuritySoftwares-Main:Shadow>=0.0.0
-        @ProgrammingTools-Main:Binutils>=0.0.0
-        @ProgrammingTools-Main:Gcc>=0.0.0
-        @Components-Main:C-Library>=0.2.0
-        @Utilities-Main:M4>=0.0.0
-        @BaseLibraries-Main:Ncurses>=0.0.0
-        @Shells-Main:Bash>=0.0.0
-        @Utilities-Main:Coreutils>=0.0.0
-        @ProgrammingTools-Main:Diffutils>=0.0.0
-        @Utilities-Main:File>=0.0.0
-        @Utilities-Main:Findutils>=0.0.0
-        @Utilities-Main:Gawk>=0.0.0
-        @Utilities-Main:Grep>=0.0.0
-        @Archivers-Main:Gzip>=0.0.0
-        @ProgrammingTools-Main:Make>=0.0.0
-        @ProgrammingTools-Main:Patch>=0.0.0
-        @Utilities-Main:Sed>=0.0.0
-        @Archivers-Main:Tar>=0.0.0
-        @Archivers-Main:Xz>=0.0.0
-        @Utilities-Main:Gettext>=0.0.0
-        @ProgrammingTools-Main:Bison>=0.0.0
-        @ProgrammingLanguages-Main:Perl>=0.0.0
-        @ProgrammingLanguages-Main:Python>=0.0.0
-        @Utilities-Main:Texinfo>=0.0.0
-        @Utilities-Main:Util-Linux>=0.0.0
+    @SecuritySoftwares-Main:Shadow>=0.0.0
+    @ProgrammingTools-Main:Binutils>=0.0.0
+    @ProgrammingTools-Main:Gcc>=0.0.0
+    @Components-Main:C-Library>=0.2.0
+    @Utilities-Main:M4>=0.0.0
+    @BaseLibraries-Main:Ncurses>=0.0.0
+    @Shells-Main:Bash>=0.0.0
+    @Utilities-Main:Coreutils>=0.0.0
+    @ProgrammingTools-Main:Diffutils>=0.0.0
+    @Utilities-Main:File>=0.0.0
+    @Utilities-Main:Findutils>=0.0.0
+    @Utilities-Main:Gawk>=0.0.0
+    @Utilities-Main:Grep>=0.0.0
+    @Archivers-Main:Gzip>=0.0.0
+    @ProgrammingTools-Main:Make>=0.0.0
+    @ProgrammingTools-Main:Patch>=0.0.0
+    @Utilities-Main:Sed>=0.0.0
+    @Archivers-Main:Tar>=0.0.0
+    @Archivers-Main:Xz>=0.0.0
+    @Utilities-Main:Gettext>=0.0.0
+    @ProgrammingTools-Main:Bison>=0.0.0
+    @ProgrammingLanguages-Main:Perl>=0.0.0
+    @ProgrammingLanguages-Main:Python>=0.0.0
+    @Utilities-Main:Texinfo>=0.0.0
+    @Utilities-Main:Util-Linux>=0.0.0
 OPTIONS
     name: Multilib
     description: Enable multilib support

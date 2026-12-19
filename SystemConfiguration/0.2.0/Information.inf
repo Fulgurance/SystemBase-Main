@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/SystemConfiguration
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.0.0
+    @SystemBase-Main:SystemBase>=0.0.0
 OPTIONS
     name: Architecture
     description: Enable architecture support
