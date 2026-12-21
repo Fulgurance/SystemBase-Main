@@ -1,0 +1,6 @@
+NAME
+    SystemBase-Main
+DESCRIPTION
+    Core installation stages for creating the target directory tree and system layout.
+TYPE
+    Software

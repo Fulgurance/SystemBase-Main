@@ -1,5 +1,3 @@
-PORT
-    SystemBase-Main
 NAME
     ChrootBase
 VERSION
@@ -7,7 +5,7 @@ VERSION
 ARCHITECTURES
     x86_64
 DESCRIPTION
-    Virtual installer to install minimal requirements for a chroot
+    Prepares the isolated target environment used during the later stages of system builds.
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/ChrootBase
 DEPENDENCIES
