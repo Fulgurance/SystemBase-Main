@@ -1,6 +1,7 @@
 class Target < ISM::SemiVirtualSoftware
 
-    @@newDirs = ["/dev","/proc","/sys","/run","/boot","/home","/mnt","/opt","/srv","/etc/opt",
+    module Default
+        Directories = ["/dev","/proc","/sys","/run","/boot","/home","/mnt","/opt","/srv","/etc/opt",
                 "/etc/sysconfig","/lib/firmware","/lib/locale","/media/floppy","/media/cdrom",
                 "/usr/share/color","/usr/share/dict","/usr/share/locale",
                 "/usr/share/man1","/usr/share/man2","/usr/share/man3",
@@ -9,24 +10,25 @@ class Target < ISM::SemiVirtualSoftware
                 "/var/cache","/var/mail","/var/opt","/var/spool","/var/lib/color","/var/log",
                 "/var/lib/misc","/var/lib/locate","/root","/tmp","/var/tmp"]
 
-    @@emptyFiles = ["/var/log/btmp","/var/log/lastlog","/var/log/faillog","/var/log/wtmp"]
+        EmptyFiles = ["/var/log/btmp","/var/log/lastlog","/var/log/faillog","/var/log/wtmp"]
+    end
 
     def prepareInstallation
         super
 
-        if option("Pass1")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}etc")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}var/log/ism")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/bin")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/sbin")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{sourcesPath}")
-            makeDirectory("#{builtSoftwareDirectoryPath}#{toolsPath}")
+        if option(name: "Pass1")
+            createDirectory(path: "#{stagedPath}etc")
+            createDirectory(path: "#{stagedPath}var/log/ism")
+            createDirectory(path: "#{stagedPath}usr/bin")
+            createDirectory(path: "#{stagedPath}usr/sbin")
+            createDirectory(path: "#{stagingPath}#{sourcesPath}")
+            createDirectory(path: "#{stagingPath}#{toolsPath}")
 
-            makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib64")
+            createDirectory(path: "#{stagedPath}usr/lib64")
 
-            if option("Multilib")
-                makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/lib32")
-                makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/libx32")
+            if option(name: "Multilib")
+                createDirectory(path: "#{stagedPath}usr/lib32")
+                createDirectory(path: "#{stagedPath}usr/libx32")
             end
 
             lsbReleaseData = <<-CODE
@@ -35,7 +37,7 @@ class Target < ISM::SemiVirtualSoftware
             DISTRIB_CODENAME="#{systemCodeName}"
             DISTRIB_DESCRIPTION="#{systemDescription}"
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/lsb-release",lsbReleaseData)
+            writeFile(path: "#{stagedPath}etc/lsb-release",data: lsbReleaseData)
 
             osReleaseData = <<-CODE
             NAME="#{systemName}"
@@ -53,61 +55,61 @@ class Target < ISM::SemiVirtualSoftware
             VARIANT="#{systemVariant}"
             VARIANT_ID="#{systemVariantId}"
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/os-release",osReleaseData)
+            writeFile(path: "#{stagedPath}etc/os-release",data: osReleaseData)
 
-            makeLink(   target: "usr/bin",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/bin",
+            createSymlink(   target: "usr/bin",
+                        path:   "#{stagedPath}/bin",
                         type:   :symbolicLink)
 
-            makeLink(   target: "usr/sbin",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/sbin",
+            createSymlink(   target: "usr/sbin",
+                        path:   "#{stagedPath}/sbin",
                         type:   :symbolicLink)
 
-            makeLink(   target: "usr/lib",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/lib",
+            createSymlink(   target: "usr/lib",
+                        path:   "#{stagedPath}/lib",
                         type:   :symbolicLink)
 
-            makeLink(   target: "lib64",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/usr/lib",
+            createSymlink(   target: "lib64",
+                        path:   "#{stagedPath}/usr/lib",
                         type:   :symbolicLink)
 
-            makeLink(   target: "usr/lib64",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}/lib64",
+            createSymlink(   target: "usr/lib64",
+                        path:   "#{stagedPath}/lib64",
                         type:   :symbolicLink)
 
-            if option("Multilib")
-                makeLink(   target: "usr/lib32",
-                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/lib32",
+            if option(name: "Multilib")
+                createSymlink(   target: "usr/lib32",
+                            path:   "#{stagedPath}/lib32",
                             type:   :symbolicLink)
-                makeLink(   target: "usr/libx32",
-                            path:   "#{builtSoftwareDirectoryPath}#{rootPath}/libx32",
+                createSymlink(   target: "usr/libx32",
+                            path:   "#{stagedPath}/libx32",
                             type:   :symbolicLink)
             end
 
-            @@newDirs.each do |dir|
-                makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}#{dir}")
+            Default::Directories.each do |dir|
+                createDirectory(path: "#{stagedPath}#{dir}")
             end
 
             hostsData = <<-CODE
             127.0.0.1  localhost $(hostname)
             ::1        localhost
             CODE
-            fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}etc/hosts",hostsData)
+            writeFile(path: "#{stagedPath}etc/hosts",data: hostsData)
 
-            @@emptyFiles.each do |file|
-                generateEmptyFile("#{builtSoftwareDirectoryPath}#{rootPath}#{file}")
+            Default::EmptyFiles.each do |file|
+                createFile(path: "#{stagedPath}#{file}")
             end
 
-            makeLink(   target: "/run",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}var/run",
+            createSymlink(   target: "/run",
+                        path:   "#{stagedPath}var/run",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "/run/lock",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}var/lock",
+            createSymlink(   target: "/run/lock",
+                        path:   "#{stagedPath}var/lock",
                         type:   :symbolicLinkByOverwrite)
 
-            makeLink(   target: "/proc/self/mounts",
-                        path:   "#{builtSoftwareDirectoryPath}#{rootPath}etc/mtab",
+            createSymlink(   target: "/proc/self/mounts",
+                        path:   "#{stagedPath}etc/mtab",
                         type:   :symbolicLink)
         end
 
@@ -116,7 +118,7 @@ class Target < ISM::SemiVirtualSoftware
     def deploy
         super
 
-        if option("Pass2")
+        if option(name: "Pass2")
             prepareChrootFileSystem
         end
 
