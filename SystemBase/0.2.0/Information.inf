@@ -84,3 +84,12 @@ OPTIONS
         @SystemUsers-Main:Uuidd>=0.1.0
         @SystemUsers-Main:Nobody>=0.1.0
         @SystemUsers-Main:Ism>=0.1.0
+COMPONENTS
+    name: Bootstrap
+BOOTSTRAP
+    stage: CrossToolchain
+    software: @SystemBase-Main:ChrootBase
+    stage: Chroot
+    software: @SystemBase-Main:SystemBase(Pass2)
+    stage: NativeToolchain
+    software: @SystemBase-Main:SystemBase

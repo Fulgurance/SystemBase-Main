@@ -115,17 +115,4 @@ class Target < ISM::SemiVirtualSoftware
 
     end
 
-    def deploy
-        super
-
-        if option(name: "Pass2")
-            prepareChrootFileSystem
-        end
-
-        if !passEnabled
-            recordCrossToolchainAsFullyBuilt
-        end
-
-    end
-
 end
