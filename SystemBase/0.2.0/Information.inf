@@ -9,31 +9,31 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/SystemBase
 DEPENDENCIES
-    @SecuritySoftwares-Main:Shadow>=0.0.0
-    @ProgrammingTools-Main:Binutils>=0.0.0
-    @ProgrammingTools-Main:Gcc>=0.0.0
+    @SecuritySoftwares-Main:Shadow
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
     Component:C-Library
-    @Utilities-Main:M4>=0.0.0
-    @BaseLibraries-Main:Ncurses>=0.0.0
-    @Shells-Main:Bash>=0.0.0
-    @Utilities-Main:Coreutils>=0.0.0
-    @ProgrammingTools-Main:Diffutils>=0.0.0
-    @Utilities-Main:File>=0.0.0
-    @Utilities-Main:Findutils>=0.0.0
-    @Utilities-Main:Gawk>=0.0.0
-    @Utilities-Main:Grep>=0.0.0
-    @Archivers-Main:Gzip>=0.0.0
-    @ProgrammingTools-Main:Make>=0.0.0
-    @ProgrammingTools-Main:Patch>=0.0.0
-    @Utilities-Main:Sed>=0.0.0
-    @Archivers-Main:Tar>=0.0.0
-    @Archivers-Main:Xz>=0.0.0
-    @Utilities-Main:Gettext>=0.0.0
-    @ProgrammingTools-Main:Bison>=0.0.0
-    @ProgrammingLanguages-Main:Perl>=0.0.0
-    @ProgrammingLanguages-Main:Python>=0.0.0
-    @Utilities-Main:Texinfo>=0.0.0
-    @Utilities-Main:Util-Linux>=0.0.0
+    @Utilities-Main:M4
+    @BaseLibraries-Main:Ncurses
+    @Shells-Main:Bash
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Diffutils
+    @Utilities-Main:File
+    @Utilities-Main:Findutils
+    @Utilities-Main:Gawk
+    @Utilities-Main:Grep
+    @Archivers-Main:Gzip
+    @ProgrammingTools-Main:Make
+    @ProgrammingTools-Main:Patch
+    @Utilities-Main:Sed
+    @Archivers-Main:Tar
+    @Archivers-Main:Xz
+    @Utilities-Main:Gettext
+    @ProgrammingTools-Main:Bison
+    @ProgrammingLanguages-Main:Perl
+    @ProgrammingLanguages-Main:Python
+    @Utilities-Main:Texinfo
+    @Utilities-Main:Util-Linux
 OPTIONS
     name: Multilib
     description: Enable multilib support
@@ -50,7 +50,7 @@ OPTIONS
     name: Pass3
     description: Enable the phase 3 building of the system base
     dependencies:
-        @Utilities-Main:Util-Linux>=0.0.0(Pass1)
+        @Utilities-Main:Util-Linux(Pass1)
         @SystemGroups-Main:Root>=0.1.0
         @SystemGroups-Main:Bin>=0.1.0
         @SystemGroups-Main:Sys>=0.1.0
