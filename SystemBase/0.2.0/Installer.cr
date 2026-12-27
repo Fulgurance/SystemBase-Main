@@ -2,7 +2,7 @@ class Target < ISM::SemiVirtualSoftware
 
     module Default
         Directories = ["/dev","/proc","/sys","/run","/boot","/home","/mnt","/opt","/srv","/etc/opt",
-                "/etc/sysconfig","/lib/firmware","/lib/locale","/media/floppy","/media/cdrom",
+                "/etc/sysconfig","/usr/lib64/firmware","/usr/lib64/locale","/media/floppy","/media/cdrom",
                 "/usr/share/color","/usr/share/dict","/usr/share/locale",
                 "/usr/share/man1","/usr/share/man2","/usr/share/man3",
                 "/usr/share/man4","/usr/share/man5","/usr/share/man6","/usr/share/man7",
