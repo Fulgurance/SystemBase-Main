@@ -10,8 +10,6 @@ WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/SystemBase
 DEPENDENCIES
     @SecuritySoftwares-Main:Shadow
-    @ProgrammingTools-Main:Binutils
-    @ProgrammingTools-Main:Gcc
     Component:C-Library
     @Utilities-Main:M4
     @BaseLibraries-Main:Ncurses
@@ -23,7 +21,6 @@ DEPENDENCIES
     @Utilities-Main:Gawk
     @Utilities-Main:Grep
     @Archivers-Main:Gzip
-    @ProgrammingTools-Main:Make
     @ProgrammingTools-Main:Patch
     @Utilities-Main:Sed
     @Archivers-Main:Tar
@@ -34,6 +31,10 @@ DEPENDENCIES
     @ProgrammingLanguages-Main:Python
     @Utilities-Main:Texinfo
     @Utilities-Main:Util-Linux
+BUILDDEPENDENCIES
+    @ProgrammingTools-Main:Binutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Multilib
     description: Enable multilib support
