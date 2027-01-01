@@ -370,3 +370,23 @@ DESCRIPTORS
     acl:
     selinux:
         label: policy
+
+    target:       /var/lib/ism-tasks
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0711
+    capabilities:
+    acl:
+    selinux:
+        label: policy
+
+    target:       /var/lib/ism-tasks/internal
+    type:         directory
+    user:         root
+    group:        root
+    mode:         0700
+    capabilities:
+    acl:
+    selinux:
+        label: policy

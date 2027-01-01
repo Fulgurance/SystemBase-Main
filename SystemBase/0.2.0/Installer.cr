@@ -1,6 +1,7 @@
 class Target < ISM::SemiVirtualSoftware
 
     module Default
+
         Directories = ["/dev","/proc","/sys","/run","/boot","/home","/mnt","/opt","/srv","/etc/opt",
                 "/etc/sysconfig","/usr/lib64/firmware","/usr/lib64/locale","/media/floppy","/media/cdrom",
                 "/usr/share/color","/usr/share/dict","/usr/share/locale",
@@ -8,7 +9,7 @@ class Target < ISM::SemiVirtualSoftware
                 "/usr/share/man4","/usr/share/man5","/usr/share/man6","/usr/share/man7",
                 "/usr/share/man8","/usr/share/misc","/usr/share/terminfo","/usr/share/zoneinfo",
                 "/var/cache","/var/mail","/var/opt","/var/spool","/var/lib/color","/var/log",
-                "/var/lib/misc","/var/lib/locate","/root","/tmp","/var/tmp"]
+                "/var/lib/misc", "/var/lib/ism-tasks", "/var/lib/ism-tasks/internal", "/var/lib/locate","/root","/tmp","/var/tmp"]
 
         EmptyFiles = ["/var/log/btmp","/var/log/lastlog","/var/log/faillog","/var/log/wtmp"]
     end
